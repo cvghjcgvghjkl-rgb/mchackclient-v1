@@ -35,7 +35,6 @@ public class ExampleMod implements ClientModInitializer {
                 client.player.sendMessage(Text.literal("§6[MCHackClient] §fGenesis Modu: " + durumMesaji), false);
             }
 
-            // 3. Mod Aktifse Özellikleri Uygula
             EntityAttributeInstance speedAttr = client.player.getAttributeInstance(EntityAttributes.GENERIC_MOVEMENT_SPEED);
             
             if (isEnabled) {
