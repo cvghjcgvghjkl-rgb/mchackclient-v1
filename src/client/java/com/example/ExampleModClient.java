@@ -11,9 +11,8 @@ import net.minecraft.entity.attribute.EntityAttributeInstance;
 import org.lwjgl.glfw.GLFW;
 
 public class ExampleMod implements ClientModInitializer {
-    // Modun durumunu ve hız ayarını burada tutuyoruz
     public static boolean isEnabled = false;
-    public static float genesisSpeed = 0.4f; // Normal hız yaklaşık 0.1'dir
+    public static float genesisSpeed = 0.4f;
 
     @Override
     public void onInitializeClient() {
@@ -33,7 +32,7 @@ public class ExampleMod implements ClientModInitializer {
             while (toggleKey.wasPressed()) {
                 isEnabled = !isEnabled;
                 
-                // Ekrana renkli bildirim gönder (§6: Altın, §a: Yeşil, §c: Kırmızı)
+                
                 String durumMesaji = isEnabled ? "§aAKTIF" : "§cKAPALI";
                 client.player.sendMessage(Text.literal("§6[MCHackClient] §fGenesis Modu: " + durumMesaji), false);
             }
